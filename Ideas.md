@@ -1,0 +1,3 @@
+* Implement some KNN based algo. E.g  [FRiS-STOLP](http://www.machinelearning.ru/wiki/index.php?title=%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%A1%D0%A2%D0%9E%D0%9B%D0%9F), [STOLP](http://www.machinelearning.ru/wiki/index.php?title=%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%A1%D0%A2%D0%9E%D0%9B%D0%9F), [DANN](http://www.stanford.edu/~hastie/Papers/dann_IEEE.pdf)
+* Add [Feature Selection](http://en.wikipedia.org/wiki/Feature_selection)
+* Add Cross-Validation with several folds
